@@ -1,0 +1,22 @@
+SplashKit Animation
+
+//Frames are declared with an f: and contain
+//the following comma separated values
+//ID,CELL,DUR,NEXT
+//
+//ID   - the frame index number
+//       this can be a range defined using [0-3] or [0,1,2,3] for example
+//CELL - the cell of the bitmap to draw
+//       this can be a range defined using [0-3] or [0,1,2,3] for example
+//DUR  - the number of times the frame need to be updated before moving to the next frame
+//NEXT - the index of the frame that follows the current frame
+
+f: 0, 1, 5, 1
+f: 1, 2, 5, 2
+f: 2, 3, 5, 3
+f: 3, 4, 5, 4
+f: 4, 5, 5, 5
+f: 5, 6, 5, 0
+
+
+// This is based on the example from https://splashkit.io/guides/animations/using-animations/
